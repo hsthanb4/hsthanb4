@@ -41,6 +41,7 @@
 <!-- MERGED-PRS:START -->
 | 合入日期 | 仓库 | PR |
 | --- | --- | --- |
+| 2026-11-22 | [Stijnus/dsh-composer-predictions](https://github.com/Stijnus/dsh-composer-predictions) | [#2](https://github.com/Stijnus/dsh-composer-predictions/pull/2) fix: keep the ghost from weaving into the composer placeholder |
 | 2026-11-11 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | [#48316](https://github.com/sgl-project/sglang/pull/48316) [Fix] offload: Keep DSA indexer parameters resident on GPU under CPU offload |
 | 2026-11-04 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | [#8473](https://github.com/NVIDIA/Megatron-LM/pull/8473) Make TrainState available in CallbackContext (#8438) |
 | 2026-11-02 | [Xiaofei-fei/dsh-prompt-history](https://github.com/Xiaofei-fei/dsh-prompt-history) | [#19](https://github.com/Xiaofei-fei/dsh-prompt-history/pull/19) feat: model continuation for the composer, and a context the model can actually use |
