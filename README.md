@@ -41,6 +41,7 @@
 <!-- MERGED-PRS:START -->
 | 合入日期 | 仓库 | PR |
 | --- | --- | --- |
+| 2026-12-07 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | [#9251](https://github.com/NVIDIA/Megatron-LM/pull/9251) [Fix] tools/checkpoint: Keep target-derived sequence shards when converting to TP>1 |
 | 2026-12-02 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | [#45558](https://github.com/sgl-project/sglang/pull/45558) [Fix] multimodal: Restrict local media reads with a path allowlist |
 | 2026-11-30 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | [#9439](https://github.com/NVIDIA/Megatron-LM/pull/9439) Fix skipped invalid preprocessing worker counts |
 | 2026-11-22 | [Stijnus/dsh-composer-predictions](https://github.com/Stijnus/dsh-composer-predictions) | [#2](https://github.com/Stijnus/dsh-composer-predictions/pull/2) fix: keep the ghost from weaving into the composer placeholder |
